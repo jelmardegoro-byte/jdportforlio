@@ -861,7 +861,7 @@
                 </div>
 
                 <h3 class="font-sans font-bold text-[#0a1628] text-base sm:text-[17px] mb-1">
-                  Landing Page Created
+                  Devignlabs — Commercial Landing Page
                 </h3>
                 <p class="text-[#2563eb] text-xs sm:text-[13px] font-semibold mb-2.5">
                   Frontend Engineering &amp; QA Validation — Devignlabs

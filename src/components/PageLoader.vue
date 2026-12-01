@@ -126,15 +126,15 @@ let messageInterval;
 
 const progress = ref(0);
 let rafId;
-const DURATION = 950; // Snappy branded entrance
+const DURATION = 600; // Snappy branded entrance
 
 onMounted(() => {
-  // Rotate status text smoothly every 240ms
+  // Rotate status text smoothly every 150ms
   let index = 0;
   messageInterval = setInterval(() => {
     index = (index + 1) % messages.length;
     currentMessage.value = messages[index];
-  }, 240);
+  }, 150);
 
   // Animate progress to 100%
   const start = performance.now();

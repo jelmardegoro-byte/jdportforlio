@@ -58,6 +58,12 @@ export default {
   methods: {
     handleScroll() {
       this.showBackToTop = window.scrollY > 400;
+      const nearBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 80;
+      if (nearBottom) {
+        this.activeSection = "contact";
+      }
     },
     scrollToTop() {
       window.scrollTo({ top: 0, behavior: "smooth" });
