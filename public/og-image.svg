@@ -24,11 +24,11 @@
   <rect x="90" y="255" width="460" height="3" rx="2" fill="#3b82f6"/>
 
   <!-- Role -->
-  <text x="90" y="310" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#60a5fa">QA Analyst  |  Configuration Analyst</text>
+  <text x="90" y="310" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="600" fill="#60a5fa">QA Engineer  |  Full-Stack Developer</text>
 
   <!-- Bio blurb -->
-  <text x="90" y="365" font-family="Inter, Arial, sans-serif" font-size="20" fill="#94a3b8">5+ years in Software QA &amp; Configuration Analysis</text>
-  <text x="90" y="395" font-family="Inter, Arial, sans-serif" font-size="20" fill="#94a3b8">Laravel Backend  |  Vue.js &amp; Tailwind CSS Frontend</text>
+  <text x="90" y="365" font-family="Inter, Arial, sans-serif" font-size="20" fill="#94a3b8">6+ years in Software QA, API Testing &amp; Configuration Analysis</text>
+  <text x="90" y="395" font-family="Inter, Arial, sans-serif" font-size="20" fill="#94a3b8">Postman &amp; Newman CI  |  Laravel  |  Vue.js 3 &amp; Tailwind CSS</text>
 
   <!-- Location -->
   <text x="90" y="450" font-family="Inter, Arial, sans-serif" font-size="18" fill="#64748b">Davao City, Philippines</text>
