@@ -928,25 +928,14 @@
                   Built a worship team song library featuring real-time chord sheet transposition (with capo shift) and set list builder. Powered by Google Sign-In, Cloud Firestore sync, and local browser backup.
                 </p>
               </div>
-              <div class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-2 gap-2.5">
+              <div class="mt-4 pt-3 border-t border-slate-100">
                 <a
                   href="https://psalmist-app.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-blue-50 hover:bg-blue-100 text-[#1d72f2] font-semibold text-xs sm:text-[13px] transition-colors"
+                  class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold text-xs sm:text-[13px] transition-colors"
                 >
-                  Launch App
-                  <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                  </svg>
-                </a>
-                <a
-                  href="https://github.com/jelmardegoro-byte/psalmist-app"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-[#0a1628] font-semibold text-xs sm:text-[13px] transition-colors"
-                >
-                  View Code
+                  Launch Live App
                   <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
                   </svg>
