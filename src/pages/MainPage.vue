@@ -556,6 +556,7 @@
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#f43f5e]/10 text-[#e11d48] text-xs font-semibold border border-[#fecdd3]">Laravel</span>
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#6366f1]/10 text-[#4f46e5] text-xs font-semibold border border-[#c7d2fe]">PHP</span>
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#42b883]/10 text-[#16a34a] text-xs font-semibold border border-[#bbf7d0]">Vue.js 3</span>
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#0284c7]/10 text-[#0284c7] text-xs font-semibold border border-[#bae6fd]">Quasar</span>
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#0ea5e9]/10 text-[#0284c7] text-xs font-semibold border border-[#bae6fd]">Tailwind CSS</span>
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#eab308]/10 text-[#b45309] text-xs font-semibold border border-[#fde68a]">JavaScript</span>
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#0284c7]/10 text-[#0369a1] text-xs font-semibold border border-[#bae6fd]">MySQL</span>
@@ -566,6 +567,7 @@
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#7c3aed]/10 text-[#6d28d9] text-xs font-semibold border border-[#ddd6fe]">Postman</span>
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#f97316]/10 text-[#ea580c] text-xs font-semibold border border-[#fed7aa]">Newman CLI</span>
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#22c55e]/10 text-[#16a34a] text-xs font-semibold border border-[#bbf7d0]">GitHub Actions</span>
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#f59e0b]/10 text-[#b45309] text-xs font-semibold border border-[#fde68a]">Firebase</span>
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#64748b]/10 text-[#475569] text-xs font-semibold border border-[#cbd5e1]">Vercel</span>
         </div>
 
@@ -622,6 +624,7 @@
                 <ul class="space-y-1.5 sm:space-y-2 text-[#475569] text-xs sm:text-[13.5px] leading-relaxed list-disc list-outside pl-4">
                   <li>Deliver contract software QA, automated API validation suites, and responsive frontend web applications for private clients and community organizations.</li>
                   <li>Architected and deployed an interactive Progressive Web App (MFC Badminton Club Queue &amp; Court Manager) with mobile-first courtside UX, automated rotation logic, and real-time state management.</li>
+                  <li>Built <strong>Psalmist</strong>, a worship team song library and real-time chord transposer (with capo shift) using Vue, Quasar, Google Sign-In via Firebase Auth, and Cloud Firestore sync.</li>
                   <li>Engineered and QA-verified production client landing pages (Devignlabs) with 100% mobile responsiveness, cross-browser compatibility, and sub-second load times.</li>
                   <li>Designed automated Postman API test collections executed via Newman CLI in GitHub Actions CI workflows for automated regression verification.</li>
                   <li>Perform comprehensive functional, UI viewport, and regression testing across modern web stacks (Vue.js 3, Tailwind CSS, REST APIs).</li>
