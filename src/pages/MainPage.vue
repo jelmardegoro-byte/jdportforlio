@@ -755,9 +755,9 @@
               <div>
                 <div class="relative overflow-hidden rounded-xl mb-4 bg-slate-100 h-48">
                   <img
-                    src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=800&q=80"
+                    src="@/assets/projects/badminton-app.png"
                     alt="MFC Badminton Peeps Club - Queue and Court Manager"
-                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
                   />
                   <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-600/90 text-white backdrop-blur-sm shadow-sm flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
@@ -805,9 +805,9 @@
               <div>
                 <div class="relative overflow-hidden rounded-xl mb-4 bg-slate-100 h-48">
                   <img
-                    src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80"
+                    src="@/assets/projects/postman-ci.png"
                     alt="REST API Validation and Regression Suite"
-                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
                   />
                   <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-600/90 text-white backdrop-blur-sm shadow-sm flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
@@ -902,9 +902,9 @@
               <div>
                 <div class="relative overflow-hidden rounded-xl mb-4 bg-slate-100 h-48">
                   <img
-                    src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80"
+                    src="@/assets/projects/psalmist-app.png"
                     alt="Psalmist - Praise and Worship Song Library and Chord Transposer"
-                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
                   />
                   <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-indigo-600/90 text-white backdrop-blur-sm shadow-sm flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
