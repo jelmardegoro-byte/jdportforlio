@@ -18,7 +18,7 @@ A high-performance, responsive personal portfolio platform engineered with **Vue
   1. **MFC Badminton Club** — Interactive Progressive Web App (PWA) with courtside queue rotation logic.
   2. **REST API Validation Suite** — Automated Postman & Newman regression tests integrated with GitHub Actions CI.
   3. **Devignlabs Landing Page** — High-performance commercial client landing page with cross-browser verification.
-  4. **Vue.js Portfolio Platform** — Component-driven portfolio architecture with structured data.
+  4. **Psalmist — Song Library & Chord Transposer** — Worship song library, capo chord transposer, and set list builder using Vue, Quasar, Firebase Auth, and Cloud Firestore.
 * **🔍 Complete Technical SEO & Discovery:**
   * Open Graph & Twitter Cards for rich social sharing.
   * Google-compliant **JSON-LD Schema (Person)** for structured search indexation.

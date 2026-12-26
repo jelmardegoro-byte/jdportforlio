@@ -894,47 +894,59 @@
               </div>
             </div>
 
-            <!-- Card 4: Vue.js Component Development -->
+            <!-- Card 4: Psalmist App (Worship Library & Chord Transposer) -->
             <div class="bg-white rounded-2xl p-5 sm:p-6 border border-[#e2eaf5] shadow-xs hover:shadow-md transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between h-full group">
               <div>
                 <div class="relative overflow-hidden rounded-xl mb-4 bg-slate-100 h-48">
                   <img
-                    src="@/assets/vue-components.jpg"
-                    alt="Vue.js Component Development"
+                    src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80"
+                    alt="Psalmist - Praise and Worship Song Library and Chord Transposer"
                     class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
-                  <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-600/90 text-white backdrop-blur-sm shadow-sm">
-                    Frontend Architecture
+                  <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-indigo-600/90 text-white backdrop-blur-sm shadow-sm flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                    Live Cloud App
                   </span>
                 </div>
 
                 <h3 class="font-sans font-bold text-[#0a1628] text-base sm:text-[17px] mb-1">
-                  Vue.js Portfolio Platform
+                  Psalmist — Song Library &amp; Chord Transposer
                 </h3>
                 <p class="text-[#2563eb] text-xs sm:text-[13px] font-semibold mb-2.5">
-                  Frontend Architecture &amp; Automated Builds
+                  Full-Stack Web App — Vue, Quasar &amp; Firebase
                 </p>
 
                 <!-- Tech Badges -->
                 <div class="flex flex-wrap gap-1.5 mb-3">
-                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-emerald-50 text-emerald-700">Vue.js 3</span>
-                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-sky-50 text-sky-700">Tailwind CSS</span>
-                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-indigo-50 text-indigo-700">Responsive UI</span>
-                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-100 text-slate-700">CI &amp; SEO</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-emerald-50 text-emerald-700">Vue.js</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-sky-50 text-sky-700">Quasar</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-amber-50 text-amber-700">Firebase Auth</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-indigo-50 text-indigo-700">Firestore</span>
                 </div>
 
                 <p class="text-[#64748b] text-xs sm:text-[13px] font-sans leading-relaxed mb-3">
-                  Engineered this personal portfolio platform using Vue.js 3 and Tailwind CSS. Features optimized sub-second load times, JSON-LD structured data, accessible design, and zero-error build verification.
+                  Built a worship team song library featuring real-time chord sheet transposition (with capo shift) and set list builder. Powered by Google Sign-In, Cloud Firestore sync, and local browser backup.
                 </p>
               </div>
-              <div class="mt-4 pt-3 border-t border-slate-100">
+              <div class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-2 gap-2.5">
                 <a
-                  href="https://github.com/jelmardegoro-byte/jdportforlio"
+                  href="https://psalmist-app.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-[#0a1628] font-semibold text-xs sm:text-[13px] transition-colors"
+                  class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-blue-50 hover:bg-blue-100 text-[#1d72f2] font-semibold text-xs sm:text-[13px] transition-colors"
                 >
-                  View Code on GitHub
+                  Launch App
+                  <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                  </svg>
+                </a>
+                <a
+                  href="https://github.com/jelmardegoro-byte/psalmist-app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-[#0a1628] font-semibold text-xs sm:text-[13px] transition-colors"
+                >
+                  View Code
                   <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
                   </svg>
