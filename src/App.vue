@@ -32,6 +32,21 @@ router.isReady().then(() => {
 });
 </script>
 
+<style>
+/* Focus-visible states for better accessibility */
+*:focus-visible {
+  outline: 2px solid #d63384 !important;
+  outline-offset: 2px;
+}
+
+/* Reduce motion for reduced-preference */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+</style>
+
 <template>
   <div>
     <Transition name="fade">

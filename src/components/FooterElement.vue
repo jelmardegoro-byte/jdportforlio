@@ -114,7 +114,7 @@
     <!-- BOTTOM: Copyright -->
     <div class="max-w-[1300px] mx-auto mt-5 pt-4 border-t border-[#132338] flex flex-col sm:flex-row items-center justify-between text-xs text-[#8fa3bf]">
       <p>&copy; {{ new Date().getFullYear() }} All rights reserved by Jelmar Degoro</p>
-      <p class="mt-1 sm:mt-0">Built with Vue.js &amp; Tailwind CSS &bull; Jelmar Degoro</p>
+      <p class="mt-1 sm:mt-0">Built with Vue.js &amp; Tailwind CSS &bull; <a href="https://jelmardegoro.vercel.app/" class="text-[#3b82f6] hover:underline">jelmardegoro.vercel.app</a></p>
     </div>
   </footer>
 </template>

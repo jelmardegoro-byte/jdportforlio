@@ -60,7 +60,9 @@
           <button
             @click="toggleSidebar"
             class="p-2 text-[#a0b0c6] hover:text-white focus:outline-none"
-            aria-label="Toggle Menu"
+            :aria-expanded="isSidebarOpen"
+            aria-controls="mobile-navigation"
+            :aria-label="isSidebarOpen ? 'Close menu' : 'Open menu'"
           >
             <svg
               v-if="!isSidebarOpen"
@@ -88,11 +90,13 @@
             </svg>
           </button>
         </div>
+
       </div>
     </nav>
 
     <!-- Mobile Sidebar Drawer -->
     <div
+      id="mobile-navigation"
       :aria-hidden="!isSidebarOpen"
       :inert="!isSidebarOpen"
       :class="{

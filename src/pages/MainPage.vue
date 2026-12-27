@@ -35,7 +35,7 @@
 
             <!-- Role subtitle -->
             <p class="text-[#a0b8d8] text-sm sm:text-base font-sans mb-4 leading-snug">
-              QA Engineer &amp; Full-Stack Developer | Laravel &bull; Vue.js &bull; Software Testing
+              QA Engineer &amp; Software Tester with Full-Stack Development Experience
             </p>
 
             <!-- Contact info row -->
@@ -102,8 +102,8 @@
                 <p class="text-[#8fa3bf] text-[11px] sm:text-xs">Test Cases &amp; APIs</p>
               </div>
               <div>
-                <p class="font-sans font-extrabold text-white text-lg sm:text-xl">100%</p>
-                <p class="text-[#8fa3bf] text-[11px] sm:text-xs">Data Integrity</p>
+                <p class="font-sans font-extrabold text-white text-lg sm:text-xl">API <span class="text-[#3b82f6] text-sm font-semibold">+</span> UAT</p>
+                <p class="text-[#8fa3bf] text-[11px] sm:text-xs">End-to-End QA</p>
               </div>
             </div>
           </div>
@@ -116,6 +116,7 @@
                 src="@/assets/bg-header.png"
                 alt="Jelmar Degoro"
                 class="relative z-10 w-full h-full object-contain object-bottom select-none"
+                fetchpriority="high"
               />
             </div>
           </div>
@@ -131,6 +132,7 @@
               alt="Jelmar Degoro"
               class="relative z-10 w-full h-auto object-contain object-bottom select-none filter contrast-[1.04] brightness-[1.02] drop-shadow-[0_20px_35px_rgba(0,0,0,0.6)]"
               style="max-height: clamp(320px, 38vw, 480px);"
+              fetchpriority="high"
             />
           </div>
 
@@ -168,12 +170,12 @@
 
             <!-- Paragraph 1 -->
             <p class="text-[#475569] text-sm sm:text-[15px] lg:text-base font-sans leading-[1.7] mb-4 sm:mb-5">
-              I'm a QA Engineer and Full-Stack Developer with over six years of enterprise experience in software quality assurance, web application engineering, insurance workflow configuration, and technical troubleshooting. I combine rigorous testing methodologies (functional, regression, API with Postman, and UAT) with modern full-stack web development using Laravel, Vue.js 3, and Tailwind CSS to build reliable, high-performance web solutions.
+              I'm a QA Engineer with over six years of enterprise experience in software quality assurance, insurance workflow configuration, and technical troubleshooting. I test web applications across functional, regression, API, and UAT cycles, and bring hands-on full-stack development experience with Laravel, Vue.js 3, and Tailwind CSS.
             </p>
 
             <!-- Paragraph 2 -->
             <p class="text-[#475569] text-sm sm:text-[15px] lg:text-base font-sans leading-[1.7]">
-              Whether diagnosing edge-case defects in complex business rules, validating Rate/Quote/Bind workflows, or engineering responsive user interfaces, I bridge the gap between quality assurance and software engineering with a detail-oriented, test-first mindset.
+              I focus on finding edge-case defects in complex business rules and validating Rate, Quote, and Bind workflows. My development experience helps me work closely with engineers and build responsive interfaces with quality in mind.
             </p>
           </div>
 
@@ -622,12 +624,11 @@
               <!-- Right: Bullets -->
               <div class="flex-1">
                 <ul class="space-y-1.5 sm:space-y-2 text-[#475569] text-xs sm:text-[13.5px] leading-relaxed list-disc list-outside pl-4">
-                  <li>Deliver contract software QA, automated API validation suites, and responsive frontend web applications for private clients and community organizations.</li>
-                  <li>Architected and deployed an interactive Progressive Web App (MFC Badminton Club Queue &amp; Court Manager) with mobile-first courtside UX, automated rotation logic, and real-time state management.</li>
-                  <li>Built <strong>Psalmist</strong>, a worship team song library and real-time chord transposer (with capo shift) using Vue, Quasar, Google Sign-In via Firebase Auth, and Cloud Firestore sync.</li>
-                  <li>Engineered and QA-verified production client landing pages (Devignlabs) with 100% mobile responsiveness, cross-browser compatibility, and sub-second load times.</li>
-                  <li>Designed automated Postman API test collections executed via Newman CLI in GitHub Actions CI workflows for automated regression verification.</li>
-                  <li>Perform comprehensive functional, UI viewport, and regression testing across modern web stacks (Vue.js 3, Tailwind CSS, REST APIs).</li>
+                  <li>Deliver software QA, API validation, and responsive frontend work for private clients and community organizations.</li>
+                  <li>Built and deployed the MFC Badminton Club PWA with mobile-first court management, automated player rotation, and persistent state.</li>
+                  <li>Built <strong>Psalmist</strong>, a worship song library and chord transposer with capo shifting, Firebase sign-in, and Firestore sync.</li>
+                  <li>Created and QA-verified client landing pages, checking responsive layouts, cross-browser behavior, and performance before release.</li>
+                  <li>Automated Postman regression collections with Newman CLI and GitHub Actions; also perform functional, viewport, and regression testing.</li>
                 </ul>
               </div>
             </div>
@@ -653,13 +654,10 @@
               <!-- Right: Bullets -->
               <div class="flex-1">
                 <ul class="space-y-1.5 sm:space-y-2 text-[#475569] text-xs sm:text-[13.5px] leading-relaxed list-disc list-outside pl-4">
-                  <li>Architected and maintained complex XML-based insurance workflow configurations, enabling reliable execution of Rate, Quote, and Bind processes across multi-tier client implementations.</li>
-                  <li>Conducted exhaustive functional, regression, and API testing using Postman, identifying and resolving critical configuration defects prior to client UAT cycles.</li>
-                  <li>Utilized XML configuration to customize, scale, and validate dynamic insurance products and business-rule compliance.</li>
-                  <li>Spearheaded root-cause investigations for complex defect reports, collaborating cross-functionally with engineering teams to accelerate issue resolution.</li>
-                  <li>Led technical troubleshooting across high-impact client implementations, verifying bug fixes and supporting zero-regression production deployments.</li>
-                  <li>Translated intricate business requirements and underwriting rules into robust system configurations with 100% data integrity.</li>
-                  <li>Supported quality assurance reviews on system updates to guarantee implemented configurations met strict client acceptance criteria.</li>
+                  <li>Configured and maintained XML-based insurance workflows for Rate, Quote, and Bind processes across client implementations.</li>
+                  <li>Translated product requirements and underwriting rules into configurations, then validated behavior through functional, regression, and API testing.</li>
+                  <li>Used Postman to find configuration defects before UAT and partnered with engineering on root-cause analysis and fixes.</li>
+                  <li>Verified system updates against client acceptance criteria and supported production releases with regression checks.</li>
                 </ul>
               </div>
             </div>
@@ -685,10 +683,9 @@
               <!-- Right: Bullets -->
               <div class="flex-1">
                 <ul class="space-y-1.5 sm:space-y-2 text-[#475569] text-xs sm:text-[13.5px] leading-relaxed list-disc list-outside pl-4">
-                  <li>Researched, reviewed, and audited business-critical datasets with rigorous accuracy and consistency benchmarks.</li>
-                  <li>Automated and performed systematic data validation checks to identify anomalies and protect database integrity.</li>
-                  <li>Maintained meticulous attention to detail when handling sensitive enterprise research outputs and client-facing datasets.</li>
-                  <li>Collaborated with team leads to resolve discrepancies and optimize data verification turnaround times.</li>
+                  <li>Researched, reviewed, and audited business-critical datasets for accuracy and consistency.</li>
+                  <li>Ran systematic validation checks, identified anomalies, and worked with team leads to resolve discrepancies.</li>
+                  <li>Prepared sensitive enterprise research outputs and client-facing datasets to established quality standards.</li>
                 </ul>
               </div>
             </div>
@@ -714,10 +711,9 @@
               <!-- Right: Bullets -->
               <div class="flex-1">
                 <ul class="space-y-1.5 sm:space-y-2 text-[#475569] text-xs sm:text-[13.5px] leading-relaxed list-disc list-outside pl-4">
-                  <li>Maintained and validated structured enterprise datasets and business-critical content for industry-leading clients.</li>
-                  <li>Executed quality assurance routines to proactively detect data inconsistencies and maintain information fidelity.</li>
-                  <li>Standardized data verification processes to streamline issue resolution and safeguard data integrity.</li>
-                  <li>Managed large-scale structured datasets with high compliance to strict quality benchmarks.</li>
+                  <li>Maintained and validated structured enterprise datasets and business-critical content for clients.</li>
+                  <li>Performed QA checks to detect inconsistencies and keep information accurate.</li>
+                  <li>Standardized verification steps and resolved data issues against established quality benchmarks.</li>
                 </ul>
               </div>
             </div>
@@ -758,6 +754,8 @@
                     src="@/assets/projects/badminton-app.png"
                     alt="MFC Badminton Peeps Club - Queue and Court Manager"
                     class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
                   />
                   <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-600/90 text-white backdrop-blur-sm shadow-sm flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
@@ -808,6 +806,8 @@
                     src="@/assets/projects/postman-ci.png"
                     alt="REST API Validation and Regression Suite"
                     class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
                   />
                   <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-600/90 text-white backdrop-blur-sm shadow-sm flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
@@ -857,6 +857,8 @@
                     src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
                     alt="Landing Page Created - Devignlabs"
                     class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
                   />
                   <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-blue-600/90 text-white backdrop-blur-sm shadow-sm">
                     Live Production
@@ -905,6 +907,8 @@
                     src="@/assets/projects/psalmist-app.png"
                     alt="Psalmist - Praise and Worship Song Library and Chord Transposer"
                     class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
                   />
                   <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-indigo-600/90 text-white backdrop-blur-sm shadow-sm flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
