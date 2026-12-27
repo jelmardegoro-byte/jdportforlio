@@ -751,7 +751,7 @@
               <div>
                 <div class="relative overflow-hidden rounded-xl mb-4 bg-slate-100 h-48">
                   <img
-                    src="@/assets/projects/badminton-app.png"
+                    src="@/assets/projects/badminton-app.jpg"
                     alt="MFC Badminton Peeps Club - Queue and Court Manager"
                     class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
                     loading="lazy"
@@ -904,7 +904,7 @@
               <div>
                 <div class="relative overflow-hidden rounded-xl mb-4 bg-slate-100 h-48">
                   <img
-                    src="@/assets/projects/psalmist-app.png"
+                    src="@/assets/projects/psalmist-app.jpg"
                     alt="Psalmist - Praise and Worship Song Library and Chord Transposer"
                     class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
                     loading="lazy"
